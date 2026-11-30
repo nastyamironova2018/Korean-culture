@@ -1,0 +1,6 @@
+{
+  "name": "Beyond the Glass: Korean Drinking Etiquette",
+  "description": "An interactive cultural guide for international students and visitors exploring the Confucian roots of Korean drinking etiquette, a five-question quiz, and three useful English expressions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
